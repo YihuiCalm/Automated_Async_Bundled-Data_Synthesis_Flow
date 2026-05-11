@@ -1,0 +1,162 @@
+{
+  "num_stages": 10,
+  "stages": [
+    {
+      "instance_name": "mp_stage1",
+      "req_pre": "req_in",
+      "ack_pre": "ack_in",
+      "req_post": "req_mid[0]",
+      "ack_post": "ack_mid[0]",
+      "din": "count_in",
+      "dout": "count_mid[2]",
+      "req_delay": 0.32,
+      "delay_inserted": 0
+    },
+    {
+      "instance_name": "mp_stage2",
+      "req_pre": "req_mid[0]",
+      "ack_pre": "ack_mid[0]",
+      "req_post": "req_mid[1]",
+      "ack_post": "ack_mid[1]",
+      "din": "count_mid[1]",
+      "dout": "count_mid[4]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage3",
+      "req_pre": "req_mid[1]",
+      "ack_pre": "ack_mid[1]",
+      "req_post": "req_mid[2]",
+      "ack_post": "ack_mid[2]",
+      "din": "count_mid[3]",
+      "dout": "count_mid[6]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage4",
+      "req_pre": "req_mid[2]",
+      "ack_pre": "ack_mid[2]",
+      "req_post": "req_mid[3]",
+      "ack_post": "ack_mid[3]",
+      "din": "count_mid[5]",
+      "dout": "count_mid[8]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage5",
+      "req_pre": "req_mid[3]",
+      "ack_pre": "ack_mid[3]",
+      "req_post": "req_mid[4]",
+      "ack_post": "ack_mid[4]",
+      "din": "count_mid[7]",
+      "dout": "count_mid[10]",
+      "req_delay": 1.84,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage6",
+      "req_pre": "req_mid[4]",
+      "ack_pre": "ack_mid[4]",
+      "req_post": "req_mid[5]",
+      "ack_post": "ack_mid[5]",
+      "din": "count_mid[9]",
+      "dout": "count_mid[12]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage7",
+      "req_pre": "req_mid[5]",
+      "ack_pre": "ack_mid[5]",
+      "req_post": "req_mid[6]",
+      "ack_post": "ack_mid[6]",
+      "din": "count_mid[11]",
+      "dout": "count_mid[14]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage8",
+      "req_pre": "req_mid[6]",
+      "ack_pre": "ack_mid[6]",
+      "req_post": "req_mid[7]",
+      "ack_post": "ack_mid[7]",
+      "din": "count_mid[13]",
+      "dout": "count_mid[16]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage9",
+      "req_pre": "req_mid[7]",
+      "ack_pre": "ack_mid[7]",
+      "req_post": "req_mid[8]",
+      "ack_post": "ack_mid[8]",
+      "din": "count_mid[15]",
+      "dout": "count_mid[18]",
+      "req_delay": 1.85,
+      "delay_inserted": 26
+    },
+    {
+      "instance_name": "mp_stage10",
+      "req_pre": "req_mid[8]",
+      "ack_pre": "ack_mid[8]",
+      "req_post": "req_out",
+      "ack_post": "ack_out",
+      "din": "count_mid[17]",
+      "dout": "count_out",
+      "req_delay": 1.86,
+      "delay_inserted": 28
+    }
+  ],
+  "data_paths": [
+    {
+      "from": "count_mid[1]",
+      "to": "count_mid[2]",
+      "delay": "1.21ns"
+    },
+    {
+      "from": "count_mid[3]",
+      "to": "count_mid[4]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[5]",
+      "to": "count_mid[6]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[7]",
+      "to": "count_mid[8]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[9]",
+      "to": "count_mid[10]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[11]",
+      "to": "count_mid[12]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[13]",
+      "to": "count_mid[14]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[15]",
+      "to": "count_mid[16]",
+      "delay": "1.23ns"
+    },
+    {
+      "from": "count_mid[17]",
+      "to": "count_mid[18]",
+      "delay": "1.23ns"
+    }
+  ]
+}

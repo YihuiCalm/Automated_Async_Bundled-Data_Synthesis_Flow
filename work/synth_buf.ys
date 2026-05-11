@@ -1,0 +1,9 @@
+
+read_liberty -lib lib/scs130lp_tt_1.62_25_nldm.lib
+read_verilog work/single_buf.v
+hierarchy -check -top single_buf
+synth -top single_buf
+dfflibmap -liberty lib/scs130lp_tt_1.62_25_nldm.lib
+abc -liberty lib/scs130lp_tt_1.62_25_nldm.lib
+clean
+write_verilog -noattr result/synth_single_buf.v

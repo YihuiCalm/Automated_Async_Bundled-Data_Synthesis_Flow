@@ -1,0 +1,26 @@
+//
+// File created by:  xmverilog
+// Do not modify this file
+//
+-noshowtop
+-ACCESS
++rwc
+-SDF_CMD_FILE
+/home/yihuiw/course/ENEE759U/Automated_Async_Bundled-Data_Synthesis_Flow/sim/work/sdf_preopt.cmd
+-DUMPTIMING
+/home/yihuiw/course/ENEE759U/Automated_Async_Bundled-Data_Synthesis_Flow/sim/work/timingdump_preopt.log
+-timescale
+1ns/1ps
+-no_analogsolver
+-MESSAGES
+-dms_perf
+-XLMODE
+./xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.09.d/hdl.var
+-WORK
+worklib
+-HASXLMODE

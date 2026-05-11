@@ -1,0 +1,28 @@
+Startpoint: mp_stage1/_07_ (rising edge-triggered flip-flop clocked by clk1)
+Endpoint: mp_stage2/_11_ (rising edge-triggered flip-flop clocked by clk2)
+Path Group: clk2
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ mp_stage1/_07_/CLK (scs130lp_dfrtp_1)
+   0.29    0.29 ^ mp_stage1/_07_/Q (scs130lp_dfrtp_1)
+   0.33    0.62 ^ _481_/X (scs130lp_xnor3_1)
+   0.19    0.81 ^ _485_/Y (scs130lp_xnor2_1)
+   0.10    0.91 v _507_/Y (scs130lp_a211oi_1)
+   0.18    1.09 ^ _510_/Y (scs130lp_o31ai_1)
+   0.12    1.21 ^ _512_/Y (scs130lp_xnor2_1)
+   0.00    1.21 ^ mp_stage2/_11_/D (scs130lp_dfrtp_1)
+           1.21   data arrival time
+
+   0.00    0.00   max_delay
+   0.00    0.00   clock reconvergence pessimism
+  -0.11   -0.11   library setup time
+          -0.11   data required time
+---------------------------------------------------------
+          -0.11   data required time
+          -1.21   data arrival time
+---------------------------------------------------------
+          -1.33   slack (VIOLATED)
+
+

@@ -1,0 +1,23 @@
+//
+// File created by:  xmverilog
+// Do not modify this file
+//
+-MESSAGES
++EMGRLOG
+xmverilog.log
+-XLSTIME
+1778536091
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.09.d/hdl.var
+-XLNAME
+xmverilog
+-XLVERSION
+"TOOL:	xmverilog	24.09-s013"
+-XLNAME
+./xcelium.d/run.lnx8664.24.09.d/ecehpavw1202e.eng.umd.edu_2671388

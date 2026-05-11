@@ -1,0 +1,13 @@
+
+read_liberty -lib lib/scs130lp_tt_1.62_25_nldm.lib
+read_verilog source/MCEL.v source/micropipeline.v work/counter_async_10stage_opt.v
+hierarchy -check -top counter_async_10stage
+
+setattr -mod -set keep_hierarchy 1 MCEL
+setattr -mod -set keep_hierarchy 1 *micropipeline*
+
+synth -top counter_async_10stage
+dfflibmap -liberty lib/scs130lp_tt_1.62_25_nldm.lib
+abc -liberty lib/scs130lp_tt_1.62_25_nldm.lib
+clean
+write_verilog -noattr result/synth_counter_opt.v

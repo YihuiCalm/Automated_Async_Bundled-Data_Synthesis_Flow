@@ -1,0 +1,14 @@
+//
+// File created by:  xmverilog
+// Do not modify this file
+//
+-access
++rwc
+-mess
+-sdf_cmd_file
+/home/yihuiw/course/ENEE759U/Automated_Async_Bundled-Data_Synthesis_Flow/sim/work/sdf_preopt.cmd
+-dumptiming
+/home/yihuiw/course/ENEE759U/Automated_Async_Bundled-Data_Synthesis_Flow/sim/work/timingdump_preopt.log
+-timescale
+1ns/1ps
+tb_counter_async_10stage.v

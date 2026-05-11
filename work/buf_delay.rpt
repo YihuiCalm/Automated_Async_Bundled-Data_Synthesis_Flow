@@ -1,0 +1,23 @@
+Startpoint: a (input port)
+Endpoint: x (output port)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v a (in)
+   0.08    0.08 v my_buf/X (scs130lp_buf_4)
+   0.00    0.08 v x (out)
+           0.08   data arrival time
+
+  10.00   10.00   max_delay
+   0.00   10.00   output external delay
+          10.00   data required time
+---------------------------------------------------------
+          10.00   data required time
+          -0.08   data arrival time
+---------------------------------------------------------
+           9.92   slack (MET)
+
+

@@ -1,0 +1,10 @@
+//
+// File created by:  xmverilog
+// Do not modify this file
+//
+-ACCESS
++rwc
+-SDF_CMD_FILE
+/home/yihuiw/course/ENEE759U/Automated_Async_Bundled-Data_Synthesis_Flow/sim/work/sdf_preopt.cmd
+-timescale
+1ns/1ps
