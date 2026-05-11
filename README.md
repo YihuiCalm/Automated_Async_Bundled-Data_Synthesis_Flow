@@ -1,6 +1,8 @@
 # Automated Async Bundled-Data Synthesis Flow
 
-Final project for **ENEE759U** (UMD). This flow automatically analyzes an asynchronous micropipeline design, inserts delay buffers where needed, synthesizes the result, and produces timing-aware outputs (optimized Verilog, SDF, and a JSON description of the pipeline).
+Final project for **ENEE759U: CAD of Digital Design** (UMD, Spring 2026), taught by **Prof. Cunxi Yu** ([website](https://ycunxi.github.io/cunxiyu/)).
+
+This flow automatically analyzes an asynchronous micropipeline design, inserts delay buffers where needed, synthesizes the result, and produces timing-aware outputs (optimized Verilog, SDF, and a JSON description of the pipeline).
 
 ---
 
